@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rami Abd | Portfolio</title>
+<style>
+body{background:#101114;color:#f4f1e9;font-family:Arial,sans-serif;padding:35px;max-width:750px;margin:auto;line-height:1.8}
+h1,h2{color:#d7b56d}
+section{background:#191b20;padding:20px;margin:18px 0;border-radius:12px}
+p{color:#ccc}
+</style>
+</head>
+<body>
+<h1>Rami Abd</h1>
+<p>Nouadhibou, Mauritania</p>
+<section>
+<h2>About Me</h2>
+<p>I am an independent beginner interested in AI data tasks and digital projects. I am ready to learn and contribute carefully to remote work.</p>
+</section>
+<section>
+<h2>Skills and Interests</h2>
+<p>AI response evaluation<br>Data annotation<br>Audio transcription<br>Arabic text review<br>Digital project research</p>
+</section>
+<section>
+<h2>Languages</h2>
+<p>Arabic and Hassaniya Arabic</p>
+</section>
+<section>
+<h2>Projects</h2>
+<p>Exploring early-stage concepts for digital services, customer loyalty systems and mobile applications.</p>
+</section>
+</body>
+</html>
